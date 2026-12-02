@@ -1,0 +1,7 @@
+.ticker-wheel{display:inline-block!important;position:relative;width:21px;height:21px;margin:0 6px;border:3px solid #171717;border-radius:50%;vertical-align:-4px}
+.ticker-wheel::after{content:'';position:absolute;inset:4px;border:2px solid var(--orange);border-radius:50%;background:#171717}
+.ticker-wheel::before{content:'';position:absolute;left:7px;top:7px;width:2px;height:2px;border-radius:50%;background:var(--orange);z-index:1}
+.ticker-car{display:inline-block!important;position:relative;width:30px;height:13px;margin:0 7px 1px;border-radius:4px 7px 2px 2px;background:#171717;vertical-align:middle}
+.ticker-car::before{content:'';position:absolute;left:7px;top:-6px;width:15px;height:8px;border-radius:7px 8px 0 0;background:#171717;transform:skew(18deg)}
+.ticker-car::after{content:'••';position:absolute;left:4px;top:3px;color:var(--orange);font-size:14px;letter-spacing:10px;line-height:1}
+.ticker-star{display:inline-block!important;width:19px;height:19px;margin:0 8px;background:var(--orange);clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 93%,50% 72%,21% 93%,32% 57%,2% 35%,39% 35%);vertical-align:-2px}

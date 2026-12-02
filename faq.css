@@ -1,0 +1,36 @@
+#faq h2 {
+  margin-bottom: 1.75rem;
+}
+
+#faq details {
+  max-width: 55rem;
+  margin-bottom: .75rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+#faq details:hover,
+#faq details[open] {
+  border-color: var(--orange);
+}
+
+#faq summary {
+  padding: .9rem clamp(1rem, 3vw, 1.5rem);
+  cursor: pointer;
+  font: 700 1.125rem/1.45 var(--display);
+}
+
+#faq summary::marker {
+  color: var(--orange);
+}
+
+#faq summary:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+}
+
+#faq details p {
+  margin: 0 clamp(1rem, 3vw, 1.5rem) 1rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--line);
+}
