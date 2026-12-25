@@ -1,7 +1,9 @@
 <!doctype html>
 <html lang="uk">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://maps.google.com https://www.google.com; form-action 'self'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#111212"><meta name="description" content="CraftAutoService у Харкові: діагностика, ремонт і технічне обслуговування авто. Перегляньте послуги, відгуки та маршрут до сервісу.">
   <title>CraftAutoService — впевненість у кожному русі</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -83,7 +85,7 @@
         <button type="button" data-channel="Telegram">Telegram</button>
         <button type="button" data-channel="Viber">Viber</button>
       </div><div class="contact-foot">CRAFTAUTOSERVICE <span>/</span> ТВОЄ АВТО В ЦЕНТРІ УВАГИ</div></div>
-    <form id="contact-form" action="./thanks.html"><div class="form-top"><h3>Залишити звернення</h3></div><p class="form-notice">Онлайн-запис поки недоступний. Для перегляду форми використовуйте вигадані дані.</p><div class="fields-row"><label for="name">Твоє ім’я<input id="name" placeholder="Наприклад, Олексій" required maxlength="60" autocomplete="off"></label><label for="phone">Номер телефону<input id="phone" type="tel" placeholder="+380 XX XXX XX XX" required pattern="[+0-9 \(\)\-]{10,20}" title="Введи від 10 до 20 символів: цифри, пробіли, +, дужки або дефіс" autocomplete="off"></label></div><label for="service">Що цікавить?<select id="service"><option>Допоможіть визначитися</option><option>Діагностика та ремонт</option><option>Технічне обслуговування</option><option>Колеса та ходова</option><option>Перевірка перед подорожжю</option><option>Сезонний догляд</option></select></label><label for="message">Кілька слів про авто <span class="optional">(необов’язково)</span><textarea id="message" rows="3" placeholder="Модель авто та що хотілося б перевірити…" maxlength="1500"></textarea></label><button class="button submit" type="submit">Переглянути підтвердження</button><p id="form-status" role="status" aria-live="polite"></p></form>
+    <form id="contact-form" action="./thanks.html"><div class="form-top"><h3>Залишити звернення</h3></div><p class="form-notice">Онлайн-запис поки недоступний. Для перегляду форми використовуйте вигадані дані.</p><div class="fields-row"><label for="name">Твоє ім’я<input id="name" pattern=".*\S.*" placeholder="Наприклад, Олексій" required maxlength="60" autocomplete="off"></label><label for="phone">Номер телефону<input id="phone" type="tel" placeholder="+380 XX XXX XX XX" required pattern="\+?(?:[ \(\)\-]*[0-9]){10,15}[ \(\)\-]*" maxlength="24" title="Введіть від 10 до 15 цифр номера телефону" autocomplete="off"></label></div><label for="service">Що цікавить?<select id="service"><option>Допоможіть визначитися</option><option>Діагностика та ремонт</option><option>Технічне обслуговування</option><option>Колеса та ходова</option><option>Перевірка перед подорожжю</option><option>Сезонний догляд</option></select></label><label for="message">Кілька слів про авто <span class="optional">(необов’язково)</span><textarea id="message" rows="3" placeholder="Модель авто та що хотілося б перевірити…" maxlength="1500"></textarea></label><button class="button submit" type="submit">Переглянути підтвердження</button><p id="form-status" role="status" aria-live="polite"></p></form>
   </div></section>
 </main>
 <section class="container section" id="faq">
