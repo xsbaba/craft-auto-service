@@ -20,3 +20,12 @@ document.querySelector('#contact-form').addEventListener('submit', event => {
   event.preventDefault();
   window.location.assign('./thanks.html');
 });
+
+const channelDialog = document.querySelector('#channel-dialog');
+for (const button of document.querySelectorAll('[data-channel]')) {
+  button.addEventListener('click', () => {
+    document.querySelector('#channel-title').textContent = button.dataset.channel;
+    channelDialog.showModal();
+  });
+}
+channelDialog.querySelector('a').addEventListener('click', () => channelDialog.close());

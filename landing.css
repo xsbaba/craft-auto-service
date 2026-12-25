@@ -1,0 +1,51 @@
+main#main { overflow-x: clip; }
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+.quick-links button {
+  padding: 0;
+  min-height: 44px;
+  color: var(--white);
+  background: transparent;
+  border: 0;
+  font: 700 14px var(--body);
+}
+.quick-links button:first-child, .quick-links button:hover { color: var(--orange); }
+#contact .quick-links button:first-child { width: 100%; text-align: left; font: 700 24px var(--display); }
+.close-channel { padding: 0; border: 0; }
+.stories { padding-bottom: clamp(60px, 7vw, 100px); }
+.stories-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.stories article {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 2vw, 32px);
+  background: var(--surface);
+  border-top: 2px solid var(--orange);
+}
+.stories h3 { font-size: 21px; line-height: 1.2; }
+.stories blockquote { margin: 20px 0 28px; color: #d2d2cf; }
+.stories article p { margin: auto 0 0; padding-top: 15px; border-top: 1px solid var(--line); color: var(--white); font-weight: 700; }
+.stories article span, .stories .source { display: block; font-size: 14px; color: var(--muted); font-weight: 400; }
+.stories .source { margin: 16px 0 0; }
+footer.container { flex-wrap: wrap; }
+.confirmation { max-width: 760px; margin: 10vh auto; padding: clamp(24px,5vw,64px); background: var(--surface); border-top: 3px solid var(--orange); }
+.confirmation h1 { font-size: clamp(36px,7vw,76px); }
+@media (max-width: 1150px) {
+  header .quick-links { display: none; }
+  .stories-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .hero-content { padding-top: 42px; padding-bottom: 110px; }
+  .hero h1 { font-size: clamp(35px, 10vw, 64px); }
+  .service h3 { font-size: clamp(21px, 6.6vw, 30px); }
+  .contact-grid > *, .services-grid > * { min-width: 0; }
+  .contact-grid h2 { font-size: clamp(29px, 8vw, 46px); }
+  .about-copy h2 { font-size: clamp(29px, 8vw, 39px); }
+  .image-word { font-size: clamp(44px, 13vw, 68px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

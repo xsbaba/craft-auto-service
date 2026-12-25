@@ -9,20 +9,26 @@
   <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
   <link rel="stylesheet" href="faq.css">
   <link rel="stylesheet" href="hero-address.css">
+  <link rel="stylesheet" href="landing.css">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Перейти до вмісту</a>
 <header><div class="container nav-wrap">
-  <a class="logo" href="#" aria-label="CraftAutoService — на головну"><span class="logo-mark" aria-hidden="true">C<span>/</span></span><span>CRAFT<span class="logo-auto">AUTO<span>SERVICE</span></span></span></a>
-  <nav id="navigation" aria-label="Головна навігація"><a href="#services">Послуги</a><a href="#offers">Пропозиції</a><a href="#about">Про сервіс</a><a href="reviews.html">Відгуки</a><a href="#contact">Контакти</a></nav>
-  <a class="button small header-cta" href="#contact">Обговорити ремонт</a><button class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Відкрити меню"><span></span><span></span></button>
+  <a class="logo" href="#top" aria-label="CraftAutoService — на головну"><span class="logo-mark" aria-hidden="true">C<span>/</span></span><span>CRAFT<span class="logo-auto">AUTO<span>SERVICE</span></span></span></a>
+  <nav id="navigation" aria-label="Головна навігація"><a href="#services">Послуги</a><a href="#offers">Пропозиції</a><a href="#about">Про сервіс</a><a href="#reviews">Відгуки</a><a href="#contact">Контакти</a></nav>
+  <div class="quick-links">
+        <button type="button" data-channel="Телефон">+38 (0XX) XXX-XX-XX</button>
+        <button type="button" data-channel="Telegram">Telegram</button>
+        <button type="button" data-channel="Viber">Viber</button>
+      </div>
+  <button class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Відкрити меню"><span></span><span></span></button>
 </div></header>
 <main id="main">
   <section class="hero">
     <img class="hero-image" src="images/photo-1486262715619-67b85e0b08d3.jpg" alt="Деталі автомобільного двигуна" fetchpriority="high">
     <div class="hero-shade"></div><div class="hero-grid" aria-hidden="true"></div>
     <div class="container hero-content"><div class="eyebrow"><span></span> АВТОСЕРВІС ІЗ ХАРАКТЕРОМ</div>
-      <a class="hero-address" href="#location">
+      <a class="hero-address" href="https://www.google.com/maps/search/?api=1&amp;query=50.0177763%2C36.3255338">
         <span>АДРЕСА СЕРВІСУ</span>
         <strong>Харків, вул. Валентинівська, 12</strong>
         <small>Як дістатися</small>
@@ -46,9 +52,37 @@
   <section id="offers" class="offers-section"><div class="container"><div class="section-heading"><div><div class="eyebrow">ВЛУЧНІ РІШЕННЯ</div><h2>МЕНШЕ КЛОПОТУ.<br><em>БІЛЬШЕ ДОРОГИ.</em></h2></div><p>Сценарії догляду, з яких зручно почати.<br>Обсяг робіт — після огляду автомобіля.</p></div>
     <div class="offers-grid"><article class="offer"><span class="offer-label">ПЕРЕД ДАЛЕКОЮ ДОРОГОЮ</span><h3>Плани на подорож?<br>Почни з перевірки.</h3><p>Гальма, шини, рідини та освітлення — увага до того, що важливо в дорозі.</p><button class="text-link" data-select="Перевірка перед подорожжю">Обрати перевірку</button><div class="offer-art road" aria-hidden="true"></div></article><article class="offer"><span class="offer-label">СЕЗОННИЙ ДОГЛЯД</span><h3>Змінюється сезон.<br>Впевненість залишається.</h3><p>Підготуй авто до нових умов: від стану акумулятора до зчеплення з дорогою.</p><button class="text-link" data-select="Сезонний догляд">Підготувати автомобіль</button><div class="offer-art wheel" aria-hidden="true"></div></article></div>
   </div></section>
-  <section id="about" class="section container about"><div class="about-visual"><img src="images/photo-1486262715619-67b85e0b08d3.jpg" loading="lazy" alt="Крупний план автомобільного двигуна"><span class="photo-corner"></span><div class="image-word">CRAFT.<br><span>CARE.</span><br>DRIVE.</div></div><div class="about-copy"><div class="eyebrow">ФІЛОСОФІЯ CRAFT</div><h2>МАЙСТЕРНІСТЬ,<br>ЯКУ <em>ВІДЧУВАЄШ.</em></h2><p>Хороший сервіс починається з простої речі — тебе чують. Що змінилося в поведінці авто? Який звук непокоїть? Куди плануєш їхати?</p><p>Ідея CraftAutoService — зрозумілий діалог, увага до деталей і ремонт, у якому кожна дія має сенс.</p><div class="principles"><div><span aria-hidden="true">✓</span><div><h3>Спочатку пояснення</h3><p>Що перевіряємо, навіщо і які є варіанти.</p></div></div><div><span aria-hidden="true">✓</span><div><h3>Рішення разом із тобою</h3><p>Узгоджений план робіт без непотрібних сюрпризів.</p></div></div><div><span aria-hidden="true">✓</span><div><h3>Турбота наперед</h3><p>Корисні рекомендації для наступних поїздок.</p></div></div></div></div></section>
+  <section id="about" class="section container about"><div class="about-visual"><img src="images/photo-1625047509168-a7026f36de04.jpg" loading="lazy" alt="Майстер оглядає автомобіль під відкритим капотом у майстерні"><span class="photo-corner"></span><div class="image-word">CRAFT.<br><span>CARE.</span><br>DRIVE.</div></div><div class="about-copy"><div class="eyebrow">ФІЛОСОФІЯ CRAFT</div><h2>МАЙСТЕРНІСТЬ,<br>ЯКУ <em>ВІДЧУВАЄШ.</em></h2><p>Хороший сервіс починається з простої речі — тебе чують. Що змінилося в поведінці авто? Який звук непокоїть? Куди плануєш їхати?</p><p>Ідея CraftAutoService — зрозумілий діалог, увага до деталей і ремонт, у якому кожна дія має сенс.</p><div class="principles"><div><span aria-hidden="true">✓</span><div><h3>Спочатку пояснення</h3><p>Що перевіряємо, навіщо і які є варіанти.</p></div></div><div><span aria-hidden="true">✓</span><div><h3>Рішення разом із тобою</h3><p>Узгоджений план робіт без непотрібних сюрпризів.</p></div></div><div><span aria-hidden="true">✓</span><div><h3>Турбота наперед</h3><p>Корисні рекомендації для наступних поїздок.</p></div></div></div></div></section>
+  <section class="container stories" id="reviews">
+    <div class="section-heading">
+      <h2>ВІДГУКИ <em>КЛІЄНТІВ</em></h2>
+      <a class="text-link" href="reviews.html">Усі відгуки</a>
+    </div>
+    <div class="stories-grid">
+      <article>
+        <h3>Діагностика ABS</h3>
+        <blockquote>На двох СТО так і не знайшли причину проблеми з ABS. Сюди приїхав за порадою знайомих, і майстри знайшли причину спрацьовування системи.</blockquote>
+        <p>Yurii Datsko <span>Chevrolet Aveo</span></p>
+      </article>
+      <article>
+        <h3>ТО та заміна лямбда-зонда</h3>
+        <blockquote>На інших сервісах не хотіли братися за мою машину. Тут швидко замінили лямбда-зонд і провели ТО. Можу рекомендувати.</blockquote>
+        <p>Юрій Хрипунов <span>Jaguar XF</span></p>
+      </article>
+      <article>
+        <h3>Ремонт автомобіля</h3>
+        <blockquote>Дякую за швидкий і якісний ремонт. Особливо здивувало, що за день мені передзвонили й запитали, як машина і чи все гаразд.</blockquote>
+        <p>Oleksandr Melnyk <span>Volvo V40</span></p>
+      </article>
+    </div>
+    <p class="source">Google Карти · Скорочений переклад з російської</p>
+  </section>
   <section class="process container"><div class="eyebrow">ВСЕ ПОЧИНАЄТЬСЯ З РОЗМОВИ</div><div class="process-grid"><div><h3>Розкажи про авто</h3><p>Модель, симптоми чи просто бажання перевірити його стан.</p></div><div><h3>Обговоримо деталі</h3><p>Уточнимо задачу й визначимо, з чого варто почати.</p></div><div><h3>Узгодимо наступний крок</h3><p>Обсяг робіт та зручний час — за попередньою домовленістю.</p></div></div></section>
-  <section id="contact" class="contact-section"><div class="container contact-grid"><div><div class="eyebrow">НА ЗВ’ЯЗКУ З ТВОЇМ АВТО</div><h2>ДАВАЙ<br><em>РОЗБЕРЕМОСЯ.</em></h2><p>Є питання або незвичний звук під капотом?<br>Розкажи нам. Знайдемо, з чого почати.</p><p><a class="text-link" href="#location">Адреса та маршрут</a></p><div class="contact-foot">CRAFTAUTOSERVICE <span>/</span> ТВОЄ АВТО В ЦЕНТРІ УВАГИ</div></div>
+  <section id="contact" class="contact-section"><div class="container contact-grid"><div><div class="eyebrow">НА ЗВ’ЯЗКУ З ТВОЇМ АВТО</div><h2>ДАВАЙ<br><em>РОЗБЕРЕМОСЯ.</em></h2><p>Є питання або незвичний звук під капотом?<br>Розкажи нам. Знайдемо, з чого почати.</p><p><a class="text-link" href="#location">Адреса та маршрут</a></p><div class="quick-links">
+        <button type="button" data-channel="Телефон">+38 (0XX) XXX-XX-XX</button>
+        <button type="button" data-channel="Telegram">Telegram</button>
+        <button type="button" data-channel="Viber">Viber</button>
+      </div><div class="contact-foot">CRAFTAUTOSERVICE <span>/</span> ТВОЄ АВТО В ЦЕНТРІ УВАГИ</div></div>
     <form id="contact-form" action="./thanks.html"><div class="form-top"><h3>Залишити звернення</h3></div><p class="form-notice">Онлайн-запис поки недоступний. Для перегляду форми використовуйте вигадані дані.</p><div class="fields-row"><label for="name">Твоє ім’я<input id="name" placeholder="Наприклад, Олексій" required maxlength="60" autocomplete="off"></label><label for="phone">Номер телефону<input id="phone" type="tel" placeholder="+380 XX XXX XX XX" required pattern="[+0-9 \(\)\-]{10,20}" title="Введи від 10 до 20 символів: цифри, пробіли, +, дужки або дефіс" autocomplete="off"></label></div><label for="service">Що цікавить?<select id="service"><option>Допоможіть визначитися</option><option>Діагностика та ремонт</option><option>Технічне обслуговування</option><option>Колеса та ходова</option><option>Перевірка перед подорожжю</option><option>Сезонний догляд</option></select></label><label for="message">Кілька слів про авто <span class="optional">(необов’язково)</span><textarea id="message" rows="3" placeholder="Модель авто та що хотілося б перевірити…" maxlength="1500"></textarea></label><button class="button submit" type="submit">Переглянути підтвердження</button><p id="form-status" role="status" aria-live="polite"></p></form>
   </div></section>
 </main>
@@ -62,10 +96,16 @@
 </section>
 <section class="container section" id="location">
   <h2>Як дістатися</h2>
-  <p>Харків, вул. Валентинівська, 12. Відкрийте маршрут і виберіть точку відправлення.</p>
+  <p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=50.0177763%2C36.3255338">Харків, вул. Валентинівська, 12</a>. Відкрийте маршрут і виберіть точку відправлення.</p>
   <iframe title="CraftAutoService на карті Харкова" src="https://maps.google.com/maps?q=50.0177763%2C36.3255338&amp;z=16&amp;output=embed" width="100%" height="340" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   <p><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=50.0177763%2C36.3255338">Прокласти маршрут</a></p>
 </section>
-<footer class="container"><a class="footer-brand" href="#">CRAFT<span>AUTO</span>SERVICE</a><a href="./privacy.html">Конфіденційність</a><a href="#faq">Часті запитання</a><a href="#location">Як дістатися</a><a href="#">Нагору</a></footer>
-<dialog id="service-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Закрити опис послуги">×</button><div class="eyebrow">CRAFTAUTOSERVICE / ПОСЛУГИ</div><h2 id="dialog-title"></h2><p id="dialog-copy"></p><ul id="dialog-list"></ul><p class="dialog-note">Вартість і доступність робіт уточнюйте в сервісі.</p><button class="button" id="dialog-choose">Обговорити цю послугу</button></dialog>
+<footer class="container"><a class="footer-brand" href="#top">CRAFT<span>AUTO</span>SERVICE</a><a href="./privacy.html">Конфіденційність</a><a href="#faq">Часті запитання</a><a href="#location">Як дістатися</a><a href="#top">Нагору</a></footer>
+<dialog id="service-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Закрити опис послуги">×</button><div class="eyebrow">CRAFTAUTOSERVICE / ПОСЛУГИ</div><h2 id="dialog-title">Послуги сервісу</h2><p id="dialog-copy"></p><ul id="dialog-list"></ul><p class="dialog-note">Вартість і доступність робіт уточнюйте в сервісі.</p><button class="button" id="dialog-choose">Обговорити цю послугу</button></dialog>
+<dialog id="channel-dialog" aria-labelledby="channel-title">
+  <form method="dialog" class="close-channel"><button class="dialog-close" aria-label="Закрити">×</button></form>
+  <h2 id="channel-title">Зв’язок</h2>
+  <p>Цей канал зв’язку ще не підключено. Можна переглянути адресу сервісу та прокласти маршрут.</p>
+  <a class="button" href="#location">Як дістатися</a>
+</dialog>
 </body></html>
